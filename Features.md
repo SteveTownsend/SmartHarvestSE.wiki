@@ -43,9 +43,3 @@
   * [Complete Alchemy and Cookery Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/19924) ore veins auto-mined
   * [Immersive Armors](https://www.nexusmods.com/skyrimspecialedition/mods/3479) 'all the armor' chest at the Skyforge not auto-looted
 
-### Acknowledgements
-[towawot](https://forums.nexusmods.com/index.php?/user/3138394-towawot/) for permission to update this marvelous mod and upload to the existing [Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/17622).
-
-[Ryan McKenzie](https://github.com/Ryan-rsm-McKenzie) for [CommonLibSSE](https://github.com/Ryan-rsm-McKenzie/CommonLibSSE), without which this would have been impossible on a non-geological timeline.
-
-[Bethesda Softworks](https://bethesdagamestudios.com/) for making the game.
