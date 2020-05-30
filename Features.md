@@ -53,6 +53,6 @@
     * add item to UserList of lootables
     * exclude item from looting
 * selected mod support
-  * [Complete Alchemy and Cookery Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/19924) ore veins auto-mined
+  * [Complete Alchemy and Cooking Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/19924) ore veins auto-mined
   * [Immersive Armors](https://www.nexusmods.com/skyrimspecialedition/mods/3479) 'all the armor' chest at the Skyforge not auto-looted
 
