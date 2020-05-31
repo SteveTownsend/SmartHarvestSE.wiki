@@ -13,4 +13,4 @@ The list of current blacklisted items is viewable in the MCM. Up to 128 are allo
 The MCM allows the user to register the current Location or Cell as black-listed. Player Houses are automatically blacklisted and auto-looting prevented. Additionally, auto-looting can optionally be prevented in settlements above a certain size.
 
 ## Item Management
-An item cannot be on WhiteListand BlackList at the same time. If this is attempted, a dialog asks for confirmation to perform a move from old list to new list.
+An item cannot be on _WhiteList_ and _BlackList_ at the same time. If this is attempted, a dialog asks for confirmation to perform a move from old list to new list.
