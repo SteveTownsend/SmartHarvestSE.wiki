@@ -52,7 +52,8 @@
     * pause/unpause looting
     * add item to UserList of lootables
     * exclude item from looting
-* selected mod support
+* base game and mod support
+  * [Prowler's Profit](https://en.uesp.net/wiki/Skyrim:Powers#Prowler.27s_Profit) perk handled correctly in play-testing
   * [Complete Alchemy and Cooking Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/19924) ore veins auto-mined
   * [Immersive Armors](https://www.nexusmods.com/skyrimspecialedition/mods/3479) 'all the armor' chest at the Skyforge not auto-looted
 
