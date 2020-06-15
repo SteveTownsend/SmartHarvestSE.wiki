@@ -11,3 +11,11 @@ The C++ plugin and Papyrus scripts auto-adjust player carry-weight to allow unin
 3. **in my own house** - when I am crafting, it's a buzz-kill to have to get stuff from my materials chest and then walk like I am at a funeral to the Workbench or Anvil. Or to stand right by my materials chest before retrieving new materials from followers or horse for storage, to avoid said funeral march in the opposite direction.
 
 For each active scenario, the mod adds a fixed large delta to player carry weight. When player state changes out of the given condition, the delta is adjusted downwards. The result should be that carry weight is increased when one or more of the conditions above hold, possibly multiple times, and then decreased when the condition no longer holds.
+
+## Compatibility
+
+There are **many** mods that manage carry-weight in ways more intelligent than this. Don't use these options if you want those mods to function as expected! For this reason, the options are all set Disabled by default in the MCM.
+
+## Known Issues
+
+My own observation, confirmed by a user Discord reports, is that these adjustment mostly work but sometimes result in large negative carry weight. This can usually be resolved by opening and closing the MCM, or drawing/sheathing weapon. I don't consider these issues to require fixing at high priority if ever.
