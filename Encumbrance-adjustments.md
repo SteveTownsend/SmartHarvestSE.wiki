@@ -10,7 +10,7 @@ The C++ plugin and Papyrus scripts auto-adjust player carry-weight to allow unin
 2. **while weapon drawn** - it's a buzz-kill to have to stop every 3 rooms when running a dungeon or fort to draw straws with followers on who carries what
 3. **in my own house** - when I am crafting, it's a buzz-kill to have to get stuff from my materials chest and then walk like I am at a funeral to the Workbench or Anvil. Or to stand right by my materials chest before retrieving new materials from followers or horse for storage, to avoid said funeral march in the opposite direction.
 
-For each active scenario, the mod adds a fixed large delta to player carry weight. When player state changes out of the given condition, the delta is adjusted downwards. The result should be that carry weight is increased when one or more of the conditions above hold, possibly multiple times, and then decreased when the condition no longer holds. The delta used for each of the three triggers is [i]+/- 100000[/i].
+For each active scenario, the mod adds a fixed large delta to player carry weight. When player state changes out of the given condition, the delta is adjusted downwards. The result should be that carry weight is increased when one or more of the conditions above hold, possibly multiple times, and then decreased when the condition no longer holds. The delta used for each of the three triggers is _+/- 100000_.
 
 ## Compatibility
 
